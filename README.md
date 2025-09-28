@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Syed Abdus Salam</h1>
-<h3 align="center">A Cyber Security enthusiast from India</h3>
+<h3 align="center">Aspiring SOC Analyst</h3>
 
 - 🌱 I’m currently learning **Comptia Netwrok+,Security+,Pentest+**
 
