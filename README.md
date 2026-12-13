@@ -1,6 +1,6 @@
 # Hi, I'm Syed Abdus Salam
 
-**Application Security Engineer** · API & web penetration testing · secure code review
+**Application Security Engineer** · API & web penetration testing · secure code review<br>
 Port Blair, India · open to remote roles and relocation
 
 [Portfolio](https://syedsalam.vercel.app) · [LinkedIn](https://www.linkedin.com/in/syed-salam/) · [Email](mailto:syedsalam.work@gmail.com) · [Résumé](https://syedsalam.vercel.app/Syed_Abdus_Salam_Resume.pdf)
