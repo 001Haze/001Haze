@@ -1,18 +1,28 @@
-<h1 align="center">Hi 👋, I'm Syed Abdus Salam</h1>
-<h3 align="center">Aspiring SOC Analyst</h3>
+# Hi, I'm Syed Abdus Salam
 
-- 🌱 I’m currently learning **Comptia Netwrok+,Security+,Pentest+**
+**Application Security Engineer** · API & web penetration testing · secure code review
+Port Blair, India · open to remote roles and relocation
 
-- 💬 Ask me about **Networking,AI Model Trainer,Security+,Digital Forensic**
-  
-- 🤖 Currently working on AI model training.
+[Portfolio](https://syedsalam.vercel.app) · [LinkedIn](https://www.linkedin.com/in/syed-salam/) · [Email](mailto:syedsalam.work@gmail.com) · [Résumé](https://syedsalam.vercel.app/Syed_Abdus_Salam_Resume.pdf)
 
-- 📫 How to reach me **salamandsalam786@gmail.com**
+### What I do
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/syed-salam/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/syed-salam/" height="30" width="40" /></a>
-</p>
+- 🔐 **Security Engineer at Peachy Technologies (Taqtics).** I run authorized penetration tests on a multi-tenant SaaS platform (APIs, web app and Android app), trace issues to their root cause and retest every fix. I also run the company's ISO 27001 and SOC 2 Type 2 audit programme.
+- 🛵 **Founder of [Lessgo](https://play.google.com/store/apps/details?id=com.lessgo.andaman_rider).** Rides, parcel delivery and scooter rental for the Andaman Islands. The rider and driver apps are live on Google Play, with access control enforced on the server.
+- 🧪 **Building in public.** I write security labs and tooling that show the work without exposing anyone's data.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+### Featured
+
+**[multi-tenant-appsec-lab](https://github.com/001Haze/multi-tenant-appsec-lab):** a multi-tenant API built twice, once with five common authorization bugs (BOLA/IDOR, mass assignment, BFLA and more) and once with each fixed at its root. It includes exploit tests, an authorization-matrix test suite, custom Semgrep rules, a CI security pipeline, a STRIDE threat model and a sample pentest report.
+
+### Focus areas
+
+`BOLA / IDOR` `BFLA` `JWT & session security` `Secure code review (Node.js / MongoDB)` `Android security` `OWASP API Top 10` `ISO 27001` `SOC 2`
+
+### Certifications
+
+CompTIA **PenTest+** · **CySA+** · **Security+** · **Network+** · Quick Heal **Certified Malware Analyst** · Quick Heal **Certified Digital Forensic Investigator**
+
+### Toolkit
+
+**Testing:** Burp Suite, OWASP ZAP, Postman, Playwright, Nmap · **Mobile:** MobSF, Frida, Jadx · **Automation:** Python, PowerShell, Semgrep · **Build:** Node.js, React, Flutter, Firebase, Docker, Azure
